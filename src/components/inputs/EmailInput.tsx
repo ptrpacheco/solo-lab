@@ -19,7 +19,8 @@ export default function EmailInput({
     <View className={`flex w-full flex-col gap-1 ${width ? width : 'w-full'}`}>
       <Text className="font-poppins-light text-sm text-black">{label}</Text>
       <TextInput
-        className="h-12 rounded-lg border border-gray-300 px-2 font-inter-regular text-sm text-black placeholder:text-gray-300"
+        className="h-12 rounded-lg border border-gray-300 px-2 font-inter-regular text-sm text-black"
+        placeholderClassName="text-gray-300"
         onChangeText={onChange}
         value={value}
         placeholder={placeholder}

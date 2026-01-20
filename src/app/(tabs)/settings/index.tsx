@@ -1,7 +1,7 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { useRouter } from 'expo-router';
 import { Pressable, ScrollView, Text, View } from 'react-native';
-import SecundaryHeader from '~/components/header/SecundaryHeader';
+import SecundaryHeader from '~/components/headers/SecundaryHeader';
 import Line from '~/components/Line';
 import SettingsItem from '~/components/SettingsItem';
 import { useAuthStore } from '~/hooks/useAuthStore';

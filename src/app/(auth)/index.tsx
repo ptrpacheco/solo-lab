@@ -1,8 +1,8 @@
 import { Image, Text, View } from 'react-native';
 import Background from '~/components/Background';
 import { logo } from '~/assets';
-import PrimaryButton from '~/components/button/PrimaryButton';
-import SecundaryButton from '~/components/button/SecundaryButton';
+import PrimaryButton from '~/components/buttons/PrimaryButton';
+import SecundaryButton from '~/components/buttons/SecundaryButton';
 import { useAuthStore } from '~/hooks/useAuthStore';
 import { useEffect } from 'react';
 import { useRouter } from 'expo-router';

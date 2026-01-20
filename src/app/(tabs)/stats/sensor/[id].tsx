@@ -1,7 +1,7 @@
 import { ScrollView, Text, View, RefreshControl, ActivityIndicator } from 'react-native';
 import { useEffect, useMemo, useState, useCallback } from 'react';
 import { useLocalSearchParams } from 'expo-router';
-import SecundaryHeader from '~/components/header/SecundaryHeader';
+import SecundaryHeader from '~/components/headers/SecundaryHeader';
 import Element from '~/components/Elements';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { useSensors } from '~/hooks/useSensors';

@@ -1,7 +1,7 @@
 import { Text, TextInput, View } from 'react-native';
 import Line from '../Line';
 import Slider from '@react-native-community/slider';
-import PrimaryButton from '../button/PrimaryButton';
+import PrimaryButton from '../buttons/PrimaryButton';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { useState, useEffect } from 'react';
 
@@ -46,7 +46,7 @@ export default function CultureModal({
       plantacao: culture,
       temperatura: temperature,
       umidade: humidity,
-      ph: acidity
+      ph: acidity,
     });
   };
 
@@ -55,7 +55,6 @@ export default function CultureModal({
       <View className="flex flex-col gap-2">
         <Text className="font-poppins-semibold text-lg">Analisar Condições</Text>
         <Line width="w-full" />
-        
 
         <View className="flex grow flex-col rounded-lg bg-white p-3 px-4 shadow-md">
           <View className="flex flex-row items-center gap-1">
@@ -108,7 +107,8 @@ export default function CultureModal({
 
       <View className="flex-row items-center gap-2">
         <TextInput
-          className="h-12 grow rounded-lg border border-gray-300 px-2 font-inter-regular text-sm text-black placeholder:text-gray-300"
+          className="h-12 grow rounded-lg border border-gray-300 px-2 font-inter-regular text-sm text-black"
+          placeholderClassName="text-gray-300"
           value={culture}
           onChangeText={setCulture}
           placeholder="Digite a cultura desejada..."

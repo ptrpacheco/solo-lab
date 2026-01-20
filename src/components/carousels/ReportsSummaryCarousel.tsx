@@ -1,14 +1,19 @@
 import { LinearGradient } from 'expo-linear-gradient';
 import { useState } from 'react';
-import {
-  View,
-  ScrollView,
-  Text,
-  NativeSyntheticEvent,
-  NativeScrollEvent,
-} from 'react-native';
+import { View, ScrollView, Text, NativeSyntheticEvent, NativeScrollEvent } from 'react-native';
 
-export default function ReportsSummaryCarousel({ ReportsSummaryData }) {
+interface ReportSummary {
+  title: string;
+  summary: string;
+}
+
+interface ReportsSummaryCarouselProps {
+  ReportsSummaryData: ReportSummary[];
+}
+
+export default function ReportsSummaryCarousel({
+  ReportsSummaryData,
+}: ReportsSummaryCarouselProps) {
   const [scrollState, setScrollState] = useState<'start' | 'middle' | 'end'>('start');
 
   const handleScroll = (e: NativeSyntheticEvent<NativeScrollEvent>) => {
@@ -35,9 +40,11 @@ export default function ReportsSummaryCarousel({ ReportsSummaryData }) {
         onScroll={handleScroll}
         scrollEventThrottle={16}>
         {ReportsSummaryData.map((report, i) => (
-          <View key={i} className="flex flex-col gap-2 border-2 border-gray-50 p-4 shadow-lg bg-white rounded-lg w-56">
-            <Text className='font-poppins-semibold text-gray-700 text-sm'>{report.title}</Text>
-            <Text className='font-inter-regular text-black text-sm'>{report.summary}</Text>
+          <View
+            key={i}
+            className="flex w-56 flex-col gap-2 rounded-lg border-2 border-gray-50 bg-white p-4 shadow-lg">
+            <Text className="font-poppins-semibold text-sm text-gray-700">{report.title}</Text>
+            <Text className="font-inter-regular text-sm text-black">{report.summary}</Text>
           </View>
         ))}
       </ScrollView>

@@ -2,14 +2,14 @@ import { useState, useEffect } from 'react';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { useRouter } from 'expo-router';
 import { Pressable, ScrollView, Text, View, Alert, ActivityIndicator } from 'react-native';
-import SecundaryHeader from '~/components/header/SecundaryHeader';
-import LabelInput from '~/components/input/LabelInput';
+import SecundaryHeader from '~/components/headers/SecundaryHeader';
+import LabelInput from '~/components/inputs/LabelInput';
 import Line from '~/components/Line';
 import SettingsItem from '~/components/SettingsItem';
 import { useAuthStore } from '~/hooks/useAuthStore';
-import EmailInput from '~/components/input/EmailInput';
-import SecundaryButton from '~/components/button/SecundaryButton';
-import PrimaryButton from '~/components/button/PrimaryButton';
+import EmailInput from '~/components/inputs/EmailInput';
+import SecundaryButton from '~/components/buttons/SecundaryButton';
+import PrimaryButton from '~/components/buttons/PrimaryButton';
 
 export default function UserInfo() {
   const router = useRouter();

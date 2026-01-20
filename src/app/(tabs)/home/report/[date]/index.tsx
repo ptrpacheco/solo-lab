@@ -1,6 +1,6 @@
 import { ScrollView, View, Text, ActivityIndicator } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
-import SecundaryHeader from '~/components/header/SecundaryHeader';
+import SecundaryHeader from '~/components/headers/SecundaryHeader';
 import { useEffect, useState } from 'react';
 import { useReports } from '~/hooks/useReports';
 import SensorsList from '~/components/SensorsList';

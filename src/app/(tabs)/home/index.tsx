@@ -1,10 +1,10 @@
 import { ScrollView, View, Text, RefreshControl, ActivityIndicator } from 'react-native';
-import HomeHeader from '~/components/header/HomeHeader';
-import ReportsCarousel from '~/components/carousel/ReportsCarousel';
-import ReportsSummaryCarousel from '~/components/carousel/ReportsSummaryCarousel';
+import HomeHeader from '~/components/headers/HomeHeader';
+import ReportsCarousel from '~/components/carousels/ReportsCarousel';
+import ReportsSummaryCarousel from '~/components/carousels/ReportsSummaryCarousel';
 import Line from '~/components/Line';
-import SensorAlert from '~/components/alert/SensorAlert';
-import PrimaryButton from '~/components/button/PrimaryButton';
+import SensorAlert from '~/components/alerts/SensorAlert';
+import PrimaryButton from '~/components/buttons/PrimaryButton';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { useEffect, useState } from 'react';
 import { useRouter } from 'expo-router';

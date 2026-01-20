@@ -2,9 +2,9 @@ import { useRouter } from 'expo-router';
 import { useState } from 'react';
 import { ActivityIndicator, Alert, Text, View } from 'react-native';
 import Background from '~/components/Background';
-import PrimaryButton from '~/components/button/PrimaryButton';
-import EmailInput from '~/components/input/EmailInput';
-import PasswordInput from '~/components/input/PasswordInput';
+import PrimaryButton from '~/components/buttons/PrimaryButton';
+import EmailInput from '~/components/inputs/EmailInput';
+import PasswordInput from '~/components/inputs/PasswordInput';
 import { useAuthStore } from '~/hooks/useAuthStore';
 
 export default function SignIn() {

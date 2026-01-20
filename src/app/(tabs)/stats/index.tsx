@@ -1,7 +1,7 @@
 import { ScrollView, View, RefreshControl, ActivityIndicator } from 'react-native';
-import SecundaryHeader from '~/components/header/SecundaryHeader';
+import SecundaryHeader from '~/components/headers/SecundaryHeader';
 import Sensors from '~/components/Sensors';
-import SensorAlert from '~/components/alert/SensorAlert';
+import SensorAlert from '~/components/alerts/SensorAlert';
 import { useEffect, useState } from 'react';
 import { useSensors } from '~/hooks/useSensors';
 

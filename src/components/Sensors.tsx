@@ -1,8 +1,8 @@
 import { Text, View } from 'react-native';
 import Line from './Line';
 import Ionicons from '@expo/vector-icons/Ionicons';
-import PrimaryButton from './button/PrimaryButton';
-import SecundaryButton from './button/SecundaryButton';
+import PrimaryButton from './buttons/PrimaryButton';
+import SecundaryButton from './buttons/SecundaryButton';
 import { useRouter } from 'expo-router';
 import StaticMapImage from './StaticMapImage';
 

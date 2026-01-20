@@ -10,7 +10,7 @@ import {
 } from 'react-native';
 import { useLocalSearchParams } from 'expo-router';
 import { LineChart } from 'react-native-chart-kit';
-import SecundaryHeader from '~/components/header/SecundaryHeader';
+import SecundaryHeader from '~/components/headers/SecundaryHeader';
 import { useEffect, useState } from 'react';
 import { useReports, ReportReading } from '~/hooks/useReports';
 import Ionicons from '@expo/vector-icons/Ionicons';

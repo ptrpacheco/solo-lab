@@ -24,7 +24,8 @@ export default function PasswordInput({
       <Text className="font-poppins-light text-sm text-black">{label}</Text>
       <View className="flex w-full flex-row gap-0">
         <TextInput
-          className="rounded-y-lg h-12 grow rounded-lg border border-gray-300 p-2 font-inter-regular text-sm text-black placeholder:text-gray-300"
+          className="rounded-y-lg h-12 grow rounded-lg border border-gray-300 p-2 font-inter-regular text-sm text-black"
+          placeholderClassName="text-gray-300"
           onChangeText={onChange}
           secureTextEntry={showPassword ? false : true}
           value={value}

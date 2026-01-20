@@ -1,14 +1,14 @@
 import { ActivityIndicator, Alert, ScrollView, Text, View } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
-import SecundaryHeader from '~/components/header/SecundaryHeader';
+import SecundaryHeader from '~/components/headers/SecundaryHeader';
 import { useEffect, useState } from 'react';
-import SelectInput from '~/components/input/SelectInput';
-import SecundaryButton from '~/components/button/SecundaryButton';
-import PrimaryButton from '~/components/button/PrimaryButton';
+import SelectInput from '~/components/inputs/SelectInput';
+import SecundaryButton from '~/components/buttons/SecundaryButton';
+import PrimaryButton from '~/components/buttons/PrimaryButton';
 import Ionicons from '@expo/vector-icons/Ionicons';
-import LabelInput from '~/components/input/LabelInput';
+import LabelInput from '~/components/inputs/LabelInput';
 import { useSensors } from '~/hooks/useSensors';
-import SensorAlert from '~/components/alert/SensorAlert';
+import SensorAlert from '~/components/alerts/SensorAlert';
 import StaticMapImage from '~/components/StaticMapImage';
 
 const iconOptions = [

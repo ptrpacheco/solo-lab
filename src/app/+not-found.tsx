@@ -1,9 +1,9 @@
 import { ScrollView, Text, View } from 'react-native';
-import SecundaryHeader from '~/components/header/SecundaryHeader';
+import SecundaryHeader from '~/components/headers/SecundaryHeader';
 import { useAuthStore } from '~/hooks/useAuthStore';
 
 export default function NotFound() {
-  const {logout, user} = useAuthStore()
+  const {logout} = useAuthStore()
 
   return (
     <View className="flex w-full flex-1 flex-col bg-white pt-4">

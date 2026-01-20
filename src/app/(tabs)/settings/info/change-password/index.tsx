@@ -2,12 +2,12 @@ import { useState } from 'react';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { useRouter } from 'expo-router';
 import { ScrollView, Text, View, Alert, ActivityIndicator } from 'react-native';
-import SecundaryHeader from '~/components/header/SecundaryHeader';
+import SecundaryHeader from '~/components/headers/SecundaryHeader';
 import Line from '~/components/Line';
 import { useAuthStore } from '~/hooks/useAuthStore';
-import SecundaryButton from '~/components/button/SecundaryButton';
-import PrimaryButton from '~/components/button/PrimaryButton';
-import PasswordInput from '~/components/input/PasswordInput';
+import SecundaryButton from '~/components/buttons/SecundaryButton';
+import PrimaryButton from '~/components/buttons/PrimaryButton';
+import PasswordInput from '~/components/inputs/PasswordInput';
 
 export default function ChangePassword() {
   const router = useRouter();

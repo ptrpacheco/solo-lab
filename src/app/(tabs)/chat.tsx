@@ -6,13 +6,13 @@ import Animated, {
   useSharedValue,
   withTiming,
 } from 'react-native-reanimated';
-import SecundaryHeader from '~/components/header/SecundaryHeader';
-import ChatInput from '~/components/input/ChatInput';
+import SecundaryHeader from '~/components/headers/SecundaryHeader';
+import ChatInput from '~/components/inputs/ChatInput';
 import { useLocation } from '~/hooks/useLocation';
 import { GEMINI_KEY, OPENWEATHER_KEY } from '@env';
 import { GoogleGenerativeAI } from '@google/generative-ai';
 import ThinkingText from '~/components/ThinkingText';
-import CultureModal, { AnalysisData } from '~/components/modal/CultureModal';
+import CultureModal, { AnalysisData } from '~/components/modals/CultureModal';
 
 const VALORES_INICIAIS = {
   temperatura: 25,

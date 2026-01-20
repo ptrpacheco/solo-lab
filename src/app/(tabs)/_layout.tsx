@@ -24,7 +24,11 @@ export default function TabLayout() {
         options={{
           headerShown: false,
           title: 'Home',
-          tabBarButton: (props) => <TouchableOpacity activeOpacity={1} {...props} />,
+          tabBarButton: (props) => {
+            const { delayLongPress, ...rest } = props as any;
+            const filteredProps = delayLongPress === null ? rest : props;
+            return <TouchableOpacity activeOpacity={1} {...filteredProps} />;
+          },
           tabBarIcon: ({ focused, color, size }) => (
             <TabIcon
               focused={focused}
@@ -41,7 +45,11 @@ export default function TabLayout() {
         options={{
           headerShown: false,
           title: 'Estatísticas',
-          tabBarButton: (props) => <TouchableOpacity activeOpacity={1} {...props} />,
+          tabBarButton: (props) => {
+            const { delayLongPress, ...rest } = props as any;
+            const filteredProps = delayLongPress === null ? rest : props;
+            return <TouchableOpacity activeOpacity={1} {...filteredProps} />;
+          },
           tabBarIcon: ({ focused, color, size }) => (
             <TabIcon
               focused={focused}
@@ -58,7 +66,11 @@ export default function TabLayout() {
         options={{
           headerShown: false,
           title: 'LabAI',
-          tabBarButton: (props) => <TouchableOpacity activeOpacity={1} {...props} />,
+          tabBarButton: (props) => {
+            const { delayLongPress, ...rest } = props as any;
+            const filteredProps = delayLongPress === null ? rest : props;
+            return <TouchableOpacity activeOpacity={1} {...filteredProps} />;
+          },
           tabBarIcon: ({ focused, color, size }) => (
             <TabIcon
               focused={focused}
@@ -75,7 +87,11 @@ export default function TabLayout() {
         options={{
           headerShown: false,
           title: 'Notificações',
-          tabBarButton: (props) => <TouchableOpacity activeOpacity={1} {...props} />,
+          tabBarButton: (props) => {
+            const { delayLongPress, ...rest } = props as any;
+            const filteredProps = delayLongPress === null ? rest : props;
+            return <TouchableOpacity activeOpacity={1} {...filteredProps} />;
+          },
           tabBarIcon: ({ focused, color, size }) => (
             <TabIcon
               focused={focused}
@@ -92,7 +108,11 @@ export default function TabLayout() {
         options={{
           headerShown: false,
           title: 'Configurações',
-          tabBarButton: (props) => <TouchableOpacity activeOpacity={1} {...props} />,
+          tabBarButton: (props) => {
+            const { delayLongPress, ...rest } = props as any;
+            const filteredProps = delayLongPress === null ? rest : props;
+            return <TouchableOpacity activeOpacity={1} {...filteredProps} />;
+          },
           tabBarIcon: ({ focused, color, size }) => (
             <TabIcon
               focused={focused}

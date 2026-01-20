@@ -1,8 +1,8 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { Dispatch, SetStateAction, useRef, useState } from 'react';
 import { Text, TextInput, View, Pressable, Animated, Easing } from 'react-native';
-import PrimaryButton from '../button/PrimaryButton';
-import SecundaryButton from '../button/SecundaryButton';
+import PrimaryButton from '../buttons/PrimaryButton';
+import SecundaryButton from '../buttons/SecundaryButton';
 
 type ChatInputProps = {
   onPressSend?: () => void;
@@ -47,7 +47,8 @@ export default function ChatInput({
         className="flex flex-row items-center gap-2 overflow-hidden"
         style={{ width: '100%', maxWidth: '100%' }}>
         <TextInput
-          className="h-12 grow rounded-lg border border-green-500 px-2 font-inter-regular text-sm text-black placeholder:text-gray-300"
+          className="h-12 grow rounded-lg border border-green-500 px-2 font-inter-regular text-sm text-black"
+          placeholderClassName="text-gray-300"
           value={textValue}
           onChangeText={onChangeText}
           placeholder="Pergunte à IA..."

@@ -1,6 +1,6 @@
 import { View } from 'react-native';
-import NotificationAlert from '~/components/alert/NotificationAlert';
-import SecundaryHeader from '~/components/header/SecundaryHeader';
+import NotificationAlert from '~/components/alerts/NotificationAlert';
+import SecundaryHeader from '~/components/headers/SecundaryHeader';
 
 export default function Notifications() {
   return (
